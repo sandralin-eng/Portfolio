@@ -27,12 +27,15 @@ This project is an analysis of an automobile air conditioning system that was or
 ## Part A: Determine the R-1234yf Operating Pressures 
 
 Using the provided R-1234yf saturated-temperature table:
+### 1. Evaporator Pressure at 5°C
 
-<span style="color: #2563eb;">**1. P<sub>sat</sub>(5°C) = 3.73075 bar**</span>
+<span style="color: #2563eb;">**P<sub>sat</sub>(5°C) = 3.73075 bar**</span>
 
-<span style="color: #2563eb;">**2. P<sub>sat</sub>(50°C) = 13.023 bar**</span>
+### 2. Condenser Pressure at 50°C
+<span style="color: #2563eb;">**P<sub>sat</sub>(50°C) = 13.023 bar**</span>
 
-<span style="color: #2563eb;">**3. P<sub>2</sub>/P<sub>1</sub> = 3.491, approximately 4.09% lower than that of the R-134a system.**</span>
+### 3. Compressor Pressure Ratio 
+<span style="color: #2563eb;">**P<sub>2</sub>/P<sub>1</sub> = 3.491, approximately 4.09% lower than that of the R-134a system.**</span>
 
 ### Calculations
 
@@ -99,24 +102,100 @@ Because the actual enthalpy is greater than the saturated vapor enthalpy at the 
 
  <span style="color: #2563eb;">**q<sub>e</sub> = 96.670 kJ/kg**</span>
 
+![Calculations]({{ site.baseurl }}/assets/images/thermo-c1.png)
+
 
 ### 2. Required Refrigerant Mass Flow Rate, Q̇<sub>e = 6.50 kW 
 
  <span style="color: #2563eb;">**ṁ = 0.06724 kg/s**</span>
 
+![Calculations]({{ site.baseurl }}/assets/images/thermo-c2.png)
+
 ### 3. Compressor Power 
 
  <span style="color: #2563eb;">**Ẇ<sub>c</sub> = 1.978 kW**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-c3.png)
 
 ### 4. Cooling COP 
 
  <span style="color: #2563eb;">**COP<sub>R</sub> = 3.286**</span>
 
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-c4.png)
+
 ### 5. Condensor Heat-Rejection Rate 
 
  <span style="color: #2563eb;">**Q̇<sub>c</sub> = 8.478 kW**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-c5.png)
 
 ### 6. Compressor Inlet Volumetric Flow Rate 
 
  <span style="color: #2563eb;">**V̇<sub>1</sub> = 0.003243 m<sup>3</sup>/s**</span>
  <span style="color: #2563eb;">**V̇<sub>1</sub> = 11.676 m<sup>3</sup>/hr**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-c6.png)
+
+## Part D: Evaluate the Conversion 
+
+Comparing the R-1234yf results with the R-134a baseline, addressing each of the following: 
+
+### 1. Change in refrigerant mass flow rate
+
+ <span style="color: #2563eb;">**33.65% increase**</span>
+
+![Calculations]({{ site.baseurl }}/assets/images/thermo-d1.png)
+
+Increase because more R-1234yf must circulate the same capacity since it has a lower refrigeration effect. 
+
+### 2. Change in compressor inlet volumetric flow rate
+
+ <span style="color: #2563eb;">**14.58% increase**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-d2.png)
+
+An increase in mass flow rate results in a higher volumetric flow rate. 
+
+### 3. Change in compressor displacement
+
+ <span style="color: #2563eb;">**14.58% increase**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-d3.png)
+
+### 4. Change in compressor power
+
+ <span style="color: #2563eb;">**10.50% increase**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-d4.png)
+
+### 5. Change in cooling COP
+
+ <span style="color: #2563eb;">**9.48% decrease**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-d5.png)
+
+ The new system is less energy efficient because more compressor power is required. 
+
+### 6. Change in condenser heat rejection requirement
+
+ <span style="color: #2563eb;">**2.27% increase**</span>
+
+ ![Calculations]({{ site.baseurl }}/assets/images/thermo-d6.png)
+
+As the compressor requires more power, the condenser also rejects more heat. 
+
+### 7. Changes in operating pressures
+
+ <span style="color: #2563eb;">**Evaporator Pressure: 2.89% increase**</span>
+
+  ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7a.png)
+
+ <span style="color: #2563eb;">**Condenser Pressure: 1.26% increase**</span>
+
+  ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7b.png)
+
+ <span style="color: #2563eb;">**Compressor Pressure Ratio: 4.09% decrease**</span>
+
+  ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7c.png)
+
+### 8. Interpretation 
