@@ -13,7 +13,7 @@ This project is an analysis of an automobile air conditioning system that was or
 ## Given Data and Assumptions 
 
 ### Fixed design requirements 
-({{ site.baseurl }}/assets/images/thermo-designreq.png)
+![]({{ site.baseurl }}/assets/images/thermo-designreq.png)
 
 ### Assumptions
 - Steady-state operation
@@ -24,7 +24,7 @@ This project is an analysis of an automobile air conditioning system that was or
 - Changes in kinetic and potential energy are negligible
 
 ## R-134a Baseline Summary 
-({{ site.baseurl }}/assets/images/thermo-r134a.png)
+![]({{ site.baseurl }}/assets/images/thermo-r134a.png)
 
 ## Part A: Determine the R-1234yf Operating Pressures 
 
@@ -95,6 +95,9 @@ Using the compressor isentropic efficiency of 0.75 and the h at states 1 and 2s,
 Because the actual enthalpy is greater than the saturated vapor enthalpy at the condenser pressure, state 2 is superheated vapor.
 
 ![State 2 calculations]({{ site.baseurl }}/assets/images/thermo-b5.png)
+
+### R-1234yf State Table 
+![R-1234yf state table]({{ site.baseurl }}/assets/images/thermo-table1.png)
 
 ## Part C: Calculate R-1234yf System Performance 
 
@@ -199,4 +202,7 @@ As the compressor requires more power, the condenser also rejects more heat.
   ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7c.png)
 
 ### 8. Interpretation 
-<span style="color: #2563eb;">Even though the cooling capacity ad saturation temperatures are unchanged, R-1234yf has different thermodynamic properties. The lower refrigeration effect of R-1234yf needs a higher mass flow rate to maintain the same cooling capacity. The compressor displacement must increase by approximately 14.58% if compressor speed and volumetric efficiency stays unchanged.The expansion valve may also require resizing or recalibration to accommodate the increased mass flow rate, different operating pressures, and different refrigerant properties.Furthermore, the increased compressor power and condenser heat-rejection requirements may require modifications to other system components.</span>
+<span style="color: #2563eb;">**Even though the cooling capacity and saturation temperatures are unchanged, R-1234yf has different thermodynamic properties. The lower refrigeration effect of R-1234yf needs a higher mass flow rate to maintain the same cooling capacity. The compressor displacement must increase by approximately 14.58% if compressor speed and volumetric efficiency stays unchanged.The expansion valve may also require resizing or recalibration to accommodate the increased mass flow rate, different operating pressures, and different refrigerant properties.Furthermore, the increased compressor power and condenser heat-rejection requirements may require modifications to other system components.**</span>
+
+### R-134a vs R-1234yf Comparison Table 
+![Refrigerant performance comparison table]({{ site.baseurl }}/assets/images/thermo-table2.png)
