@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE 2210 Thermodynamics Portfolio
+title: MAE 2210 Thermodynamics Automobile Air-Conditioning System
 description: Fall 2026 Thermodynamics Portfolio Assignment
 technologies:
   - Thermodynamics
@@ -92,3 +92,31 @@ Using the compressor isentropic efficiency of 0.75 and the h at states 1 and 2s,
 Because the actual enthalpy is greater than the saturated vapor enthalpy at the condenser pressure, state 2 is superheated vapor.
 
 ![State 2 calculations]({{ site.baseurl }}/assets/images/thermo-b5.png)
+
+## Part C: Calculate R-1234yf System Performance 
+
+### 1. Refrigeration Effect 
+
+ <span style="color: #2563eb;">**q<sub>e</sub> = 96.670 kJ/kg**</span>
+
+
+### 2. Required Refrigerant Mass Flow Rate, Q̇<sub>e = 6.50 kW 
+
+ <span style="color: #2563eb;">**ṁ = 0.06724 kg/s**</span>
+
+### 3. Compressor Power 
+
+ <span style="color: #2563eb;">**Ẇ<sub>c</sub> = 1.978 kW**</span>
+
+### 4. Cooling COP 
+
+ <span style="color: #2563eb;">**COP<sub>R</sub> = 3.286**</span>
+
+### 5. Condensor Heat-Rejection Rate 
+
+ <span style="color: #2563eb;">**Q̇<sub>c</sub> = 8.478 kW**</span>
+
+### 6. Compressor Inlet Volumetric Flow Rate 
+
+ <span style="color: #2563eb;">**V̇<sub>1</sub> = 0.003243 m<sup>3</sup>/s**</span>
+ <span style="color: #2563eb;">**V̇<sub>1</sub> = 11.676 m<sup>3</sup>/hr**</span>
