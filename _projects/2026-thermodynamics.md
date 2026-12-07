@@ -13,6 +13,7 @@ This project is an analysis of an automobile air conditioning system that was or
 ## Given Data and Assumptions 
 
 ### Fixed design requirements 
+({{ site.baseurl }}/assets/images/thermo-designreq.png)
 
 ### Assumptions
 - Steady-state operation
@@ -23,7 +24,8 @@ This project is an analysis of an automobile air conditioning system that was or
 - Changes in kinetic and potential energy are negligible
 
 ## R-134a Baseline Summary 
-(image from the pdf)
+({{ site.baseurl }}/assets/images/thermo-r134a.png)
+
 ## Part A: Determine the R-1234yf Operating Pressures 
 
 Using the provided R-1234yf saturated-temperature table:
@@ -36,8 +38,6 @@ Using the provided R-1234yf saturated-temperature table:
 
 ### 3. Compressor Pressure Ratio 
 <span style="color: #2563eb;">**P<sub>2</sub>/P<sub>1</sub> = 3.491, approximately 4.09% lower than that of the R-134a system.**</span>
-
-### Calculations
 
 Because there are negligible pressure losses across the evaporator, P<sub>1</sub> = P<sub>4</sub>.
 Because there are negligible pressure losses across the condenser, P<sub>2</sub> = P<sub>3</sub>.
@@ -199,3 +199,4 @@ As the compressor requires more power, the condenser also rejects more heat.
   ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7c.png)
 
 ### 8. Interpretation 
+<span style="color: #2563eb;">Even though the cooling capacity ad saturation temperatures are unchanged, R-1234yf has different thermodynamic properties. The lower refrigeration effect of R-1234yf needs a higher mass flow rate to maintain the same cooling capacity. The compressor displacement must increase by approximately 14.58% if compressor speed and volumetric efficiency stays unchanged.The expansion valve may also require resizing or recalibration to accommodate the increased mass flow rate, different operating pressures, and different refrigerant properties.Furthermore, the increased compressor power and condenser heat-rejection requirements may require modifications to other system components.</span>
