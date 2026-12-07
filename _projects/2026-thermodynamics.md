@@ -193,7 +193,7 @@ As the compressor requires more power, the condenser also rejects more heat.
 
   ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7a.png)
 
- <span style="color: #2563eb;">**Condenser Pressure: 1.26% increase**</span>
+ <span style="color: #2563eb;">**Condenser Pressure: 1.26% decrease**</span>
 
   ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7b.png)
 
@@ -202,7 +202,17 @@ As the compressor requires more power, the condenser also rejects more heat.
   ![Calculations]({{ site.baseurl }}/assets/images/thermo-d7c.png)
 
 ### 8. Interpretation 
-<span style="color: #2563eb;">**Even though the cooling capacity and saturation temperatures are unchanged, R-1234yf has different thermodynamic properties. The lower refrigeration effect of R-1234yf needs a higher mass flow rate to maintain the same cooling capacity. The compressor displacement must increase by approximately 14.58% if compressor speed and volumetric efficiency stays unchanged.The expansion valve may also require resizing or recalibration to accommodate the increased mass flow rate, different operating pressures, and different refrigerant properties.Furthermore, the increased compressor power and condenser heat-rejection requirements may require modifications to other system components.**</span>
+**Even though the cooling capacity (6.50 kW) and saturation temperatures (5°C and 50°C) stays the same, R-1234yf has different thermodynamic properties than R-134a. Because of this, several components of the system may need to be modified.**
+
+**Compressor: R-1234yf has a 25.18% lower refrigeration effect, which means more refrigerant needs to circulate through the system to have the same cooling capacity. The mass flow rate increases by 33.65%, while the compressor inlet volumetric flow rate only increases by 14.58% because R-1234yf has a lower specific volume at the compressor inlet. If compressor speed and volumetric efficiency stay the same, the compressor displacement must also increase by 14.58%. Otherwise, the existing compressor would need to run faster to maintain the same cooling capacity.**
+
+**Compressor Power: Although R-1234yf has a lower pressure ratio and requires less compression work per kilogram, the increased mass flow rate would cause the overall compressor power to increase by 10.50%. As a result, the cooling COP decreases from 3.63 to 3.286. This means the new system is less energy efficient under the given conditions, and the compressor may need more power.**
+
+**Expansion Valve: The expansion valve needs to accommodate a 33.65% increase in mass flow rate while operating with a slightly smaller pressure difference. Because of this, the valve may need to be resized. The quality at state 4 also increases from 0.329 to 0.396, meaning a larger portion of the refrigerant becomes vapor after passing through the expansion valve. This affects the flow entering the evaporator and should be considered when redesigning the system.**
+
+**Condenser and other components: Since the compressor requires more power, the condenser must reject 2.27% more heat. The condenser should be reevaluated to make sure it can handle the additional heat.**
+
+**Conclusion: Even with the same cooling capacity and saturation temperatures, the two system has different flow rates, power requirements, and heat-rejection rates. The compressor and expansion valve may need to be modified, while the remaining components should be evaluated to make sure they can handle the new operating conditions.**
 
 ### R-134a vs R-1234yf Comparison Table 
 ![Refrigerant performance comparison table]({{ site.baseurl }}/assets/images/thermo-table2.png)
