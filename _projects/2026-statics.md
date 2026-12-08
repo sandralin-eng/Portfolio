@@ -1,0 +1,60 @@
+---
+layout: project
+title: ENGRD 2020 Statics and Mechanics of Solids - Pratt Truss Bridge Design
+description: Fall 2026 Statics Portfolio Assignment
+technologies:
+  - Statics
+  - Structural Analysis
+  - Mechanical Design
+  - Mechanics of Materials
+featured: true
+---
+## Project Overview 
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction.
+
+In this portfolio I will be: 
+1. Proposing a suitable truss configuration.
+2. Selecting appropriate material, cross-sectional geometry and dimensions of each
+member.
+3. Verifying that the structure meets the required factor of safety.
+4. Minimizing the total weight of the structure while satisfying all design requirements
+
+## Design Requirements 
+1. Rigid Bridge 
+2. Constructed from straight members connected by idealized pin joints.
+3. Symmetrical about the centerline of the bridge.
+### Specifications 
+*insert photo* 
+### Loading Conditions 
+1. The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load.
+2. The loading must be transferred symmetrically to the two longitudinal trusses.
+3. Include the self-weight of the truss members in the final design verification. 
+
+## Initial Design Concepts 
+While researching bridge trusses, I kept in mind that the goal is to design a lightweight pedestrian bridge that minimizes the amount of material used while remaining structurally safe. I initially selected three simpler designs: the Warren, Pratt, and Howe trusses. Below, I will investigate each of these designs.
+### Design A: Warren Truss 
+The Warren truss has alternating tension and compression diagonal members that eliminate the need for vertical members in this bridge configuration. This could potentially reduce the amount of material needed and simplify construction.
+### Design B: Pratt Truss 
+The Pratt truss has interior diagonal members that experience tension, while its vertical members, top chord, and inclined end members primarily experience compression. Having the longer interior diagonal members in tension helps reduce concerns about buckling. 
+### Design C: Howe Truss 
+The Howe truss has interior diagonal members oriented in the opposite direction to those of the Pratt truss. Under typical downward loads, its interior diagonal members experience compression, while its vertical members experience tension.
+
+### Truss Consideration 
+Since the goal is to design a lightweight bridge that is also safe for pedestrian crossing, I will examine each truss based on how its members experience tension and compression.
+
+An interesting thing to note is that the Pratt and Howe trusses have opposite interior diagonal orientations, meaning that their diagonal and vertical members generally experience reversed force conditions under typical downward loads.
+
+After some more research, I found that Pratt trusses are often favored for steel and iron bridges because their longer interior diagonal members work efficiently in tension. On the other hand, Howe trusses were historically more popular in timber construction because wood performs well in compression parallel to its grain, allowing wooden diagonal members to be paired with iron vertical members in tension.
+
+Since wood is not being considered as a structural material for this bridge, the Howe truss is less appealing. Its longer compression diagonals may require larger cross-sectional dimensions to prevent buckling, potentially increasing the overall weight of the bridge.
+
+Based on these considerations, I decided to move forward with the Warren and Pratt trusses to determine which requires less material while still satisfying the safety and deflection requirements.
+
+## Truss Comparison 
+
+### Design Geometry and Assumptions 
+To fairly compare the Warren and Pratt trusses, I decided to keep the initial dimensions and loading conditions the same for both designs. This would show how the truss configuration itself affects the  performance and amount of material needed.
+
+Both designs would have a span of 12 m, a height of 2.5 m, and six bottom panels, each measuring 2 m in length. These dimensions would be adjusted later to further optimize the weight of the bridge.
+
+Each bridge consists of two identical longitudinal trusses separated by a width of 2 m. The pedestrian load is assumed to be evenly distributed between the two trusses, allowing each truss to be analyzed independently. All connections are assumed to be idealized pin joints, so the truss members experience only axial tension or compression. A pin support and a roller support are placed at opposite ends of each truss.
