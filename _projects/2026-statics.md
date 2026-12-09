@@ -84,7 +84,7 @@ Because the bottom of both bridges are the same, the support reactions at A and 
 
 **A<sub>x</sub> = 0kN**
 
-![]({{ site.baseurl }}/assets/images/statics-reactions.png)
+![]({{ site.baseurl }}/assets/images/statics-reactionscalc.png)
 
 ## Design A: Warren Truss 
 
