@@ -172,6 +172,7 @@ Rearranging the normal stress equation, we can determine the minimum cross-secti
 $$
 A_{\min} = \frac{|F|}{\sigma_{\text{allow}}}
 $$
+
 For the cross-sectional geometry, I decided to use solid square cross sections for all members of the Pratt truss. Since the members are assumed to experience only axial tension or compression and buckling is neglected I chose a solid square cross section to simplify the calculations and manufacturing of the members. 
 
 The cross-sectional area can be calculated using:
@@ -187,32 +188,44 @@ After calculating the minimum cross-sectional area required for each member, I n
 ![]({{ site.baseurl }}/assets/images/statics-area.png)
 
 Selected dimensions (not final): 
+
 Group Bottom *(AB, FG, BC, EF, CD, DE)*: 7 x 7 mm 
+
 Group Top *(HI, KL, IJ JK)*: 8 x 8 mm 
+
 Group End *(AH, GL)*: 7 x 7 mm 
+
 Group Diagonal *(HC, LE, ID, KD)*: 6 x 6 mm 
+
 Group Vertical *(BH, FL, CI, EK, DJ)*: 4 x 4 mm 
 
 # Self Weight Analysis 
 After choosing the dimensions of each member, I will now calculate their masses and weights. Using 
+
 $$ 
-ρ = 7860 kg/m<sup>3</sup>
+ρ = 7860 kg/m^3
 $$ 
+
 the mass and weight of each member is 
+
 $$ 
 m = ρAL, W = mg 
 $$ 
+
 where g = 9.81 m/s<sup>2</sup>. 
 
 ![]({{ site.baseurl }}/assets/images/statics-weight.png)
 
 Using the above table values, the mass of one truss is 
-$$ 
-m<sub>truss</sub> = 16.308 kg 
-$$ 
-and the mass of the two longitudinal trusses are 
+
 $$
-m<sub>total</sub> = 32.616 kg
+m_{\text{truss}} = 16.308 \text{ kg}
+$$
+
+The total mass of the two longitudinal trusses is:
+
+$$
+m_{\text{total}} = 32.616 \text{ kg}
 $$
 
 Now that we have the weight of each member, it can be distributed to the joints: we will distribute half of each member's weight to each of its endpoints.
@@ -234,9 +247,11 @@ The minimum factor of safety was found to be approximately 2.09 in members AH an
 
 # Vertical Deflection 
 Using the unit load method 
+
 $$
 \delta_D = \sum_{i=1}^{21} \frac{F_i f_i L_i}{A_i E}
 $$
+
 Using the Truss Simulator, I applied a load of -1N at joint D (node 3), and obtained the following table values: 
 
 ![]({{ site.baseurl }}/assets/images/statics-jhu2.png)
