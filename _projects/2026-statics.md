@@ -32,6 +32,7 @@ member.
 2. The loading must be transferred symmetrically to the two longitudinal trusses.
 3. Include the self-weight of the truss members in the final design verification. 
 
+
 # Initial Design Concepts 
 While researching bridge trusses, I kept in mind that the goal is to design a lightweight pedestrian bridge that minimizes the amount of material used while remaining structurally safe. I initially selected three simpler designs: the Warren, Pratt, and Howe trusses. Below, I will investigate each of these designs.
 
@@ -234,8 +235,11 @@ Now that we have the weight of each member, it can be distributed to the joints:
 
 ## Updated Member Force Analysis
 
-After incorporating the self-weight of each member into the loading conditions, I used the Johns Hopkins University Truss Simulator to recalculate the member forces instead of repeating the method of joints by hand.
+After incorporating the self-weight of each member into the loading conditions, I used the [Johns Hopkins University Truss Simulator](https://ei.jhu.edu/truss-simulator/) to recalculate the member forces.The simulator automates the process by using the geometry, support conditions, and applied loads to solve the horizontal and vertical equilibrium equations at each joint.
 
+The results obtained from the simulator agree with my sample calculation at joint A.
+
+![]({{ site.baseurl }}/assets/images/statics-sample.png)
 ![]({{ site.baseurl }}/assets/images/statics-jhu.png)
 ![]({{ site.baseurl }}/assets/images/statics-jhu1.png)
 
