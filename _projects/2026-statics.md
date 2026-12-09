@@ -263,7 +263,9 @@ Using the Truss Simulator, I applied a load of -1N at joint D (node 3), and obta
 
 Using the unit load coefficients obtained from the truss simulator, [\delta_D can be calculated.](https://www.desmos.com/calculator/upis7pwxqr)
 
-The total downward displacement at joint D for one of the longitudinal truss is 17.806 mm downwards, which is below the maximum allowable vertical deflection of 25 mm.
+The total downward displacement at joint D for one of the longitudinal truss is **17.806 mm** downwards, which is below the maximum allowable vertical deflection of 25 mm.
+
+After checking the vertical displacement at the remaining joints, the maximum downward displacement was found to be **17.814 mm** at joint J. Both values are below the maximum allowable vertical deflection of 25 mm.
 
 # Design Iteration 
 Since the vertical deflection for our first iteration is less than the maximum allowable vertical deflection, we can try different dimensions for the cross section of the members. Still taking into account b<sub>min</sub> and for manufacturing purposes we will keep dimensions rounded to the nearest tenth of a millimeter, the next iteration tested will be the following: 
@@ -286,6 +288,7 @@ Reducing the cross-sectional dimensions resulted in a decrease in both the total
 However, the second iteration still satisfies both the minimum required factor of safety of 2.0 and the maximum allowable vertical deflection of 25 mm. Compared to the first iteration, the second iteration uses approximately 8.83% less material. Based on these results, I decided to use the second iteration as my final design.
 
 # Final Design & Conclusion 
+![]({{ site.baseurl }}/assets/images/statics-finaldrawing.png)
 ![]({{ site.baseurl }}/assets/images/statics-final.png)
 
 After comparing different truss configurations and testing different cross-sectional dimensions, I was able to develop a lightweight Pratt truss design that satisfies the given structural requirements.
