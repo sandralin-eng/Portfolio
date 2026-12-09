@@ -239,7 +239,7 @@ After incorporating the self-weight of each member into the loading conditions, 
 
 The results obtained from the simulator agree with my sample calculation at joint A.
 
-![]({{ site.baseurl }}/assets/images/statics-sample.png)
+![]({{ site.baseurl }}/assets/images/statics-sample.jpg)
 ![]({{ site.baseurl }}/assets/images/statics-jhu.png)
 ![]({{ site.baseurl }}/assets/images/statics-jhu1.png)
 
@@ -288,7 +288,7 @@ Reducing the cross-sectional dimensions resulted in a decrease in both the total
 However, the second iteration still satisfies both the minimum required factor of safety of 2.0 and the maximum allowable vertical deflection of 25 mm. Compared to the first iteration, the second iteration uses approximately 8.83% less material. Based on these results, I decided to use the second iteration as my final design.
 
 # Final Design & Conclusion 
-![]({{ site.baseurl }}/assets/images/statics-finaldrawing.png)
+![]({{ site.baseurl }}/assets/images/statics-finaldrawing.jpg)
 ![]({{ site.baseurl }}/assets/images/statics-final.png)
 
 After comparing different truss configurations and testing different cross-sectional dimensions, I was able to develop a lightweight Pratt truss design that satisfies the given structural requirements.
