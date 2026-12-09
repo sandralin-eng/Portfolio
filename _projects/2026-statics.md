@@ -261,7 +261,7 @@ Using the Truss Simulator, I applied a load of -1N at joint D (node 3), and obta
 ![]({{ site.baseurl }}/assets/images/statics-jhu2.png)
 ![]({{ site.baseurl }}/assets/images/statics-deflection.png)
 
-Using the unit load coefficients obtained from the truss simulator, \delta_D can be calculated. 
+Using the unit load coefficients obtained from the truss simulator, [\delta_D can be calculated.](https://www.desmos.com/calculator/upis7pwxqr)
 
 The total downward displacement at joint D for one of the longitudinal truss is 17.806 mm downwards, which is below the maximum allowable vertical deflection of 25 mm.
 
