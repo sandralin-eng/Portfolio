@@ -58,3 +58,39 @@ To fairly compare the Warren and Pratt trusses, I decided to keep the initial di
 Both designs would have a span of 12 m, a height of 2.5 m, and six bottom panels, each measuring 2 m in length. These dimensions would be adjusted later to further optimize the weight of the bridge.
 
 Each bridge consists of two identical longitudinal trusses separated by a width of 2 m. The pedestrian load is assumed to be evenly distributed between the two trusses, allowing each truss to be analyzed independently. All connections are assumed to be idealized pin joints, so the truss members experience only axial tension or compression. A pin support and a roller support are placed at opposite ends of each truss.
+
+## Member Force Analysis 
+## Design A: Warren Truss 
+
+** insert photo of the truss **
+
+Next I calculated the length and angle of each diagonal member: 
+L = 2.693m 
+θ = 68.20°
+
+### Loading Conditions 
+Since the bridge consists of two of the longitudinal trusses, the pedestrian load acting on each of them is P = 15kN. The uniform distrubted load is w = 15kN / 12m = 1.25 kN/m. 
+
+I will use a fairly straightforward way to split the distributed load onto each of the node. All of the middle nodes typically assume the (distributed load x length of the member) while the end nodes have half of that point/equivalent load.
+
+For *Interior Joints* (B, C, D, E, F): P = 1.25kN/m(2m) = 2.5 kN 
+For *End Joints* (A, G): P = 1.25kN/m(1m) = 1.25 kN 
+
+### Support Reactions 
+*insert image of the FBD* 
+*insert image of support reaction calculations* 
+
+A<sub>y</sub> = G<sub>y</sub> = 7.5kN 
+
+A<sub>x</sub> = 0kN 
+
+### Member force analysis 
+Before performing the calculations, I will assume all of the unknown member forces are initially in tension. Since the Warren truss is symmetric, I will only solve half of the truss. 
+
+### Joint A 
+*image*
+**F<sub>AH</sub> = 6.731 kN (C)** 
+
+**F<sub>AB</sub> = 2.50 kN (T)** 
+
+### Joint H 
