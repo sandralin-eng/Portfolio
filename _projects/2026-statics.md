@@ -275,5 +275,3 @@ The final design uses ASTM-A709 Grade 345 steel and has a total longitudinal tru
 
 Although the final design satisfies the requirements of this project, there are additional factors that would need to be considered before constructing the bridge, including buckling, connection design, lateral stability, and different loading conditions.
 
-Overall, this project allowed me to apply concepts from statics and mechanics of materials to a real-world engineering problem while balancing structural safety, material usage, and manufacturing considerations.
-
