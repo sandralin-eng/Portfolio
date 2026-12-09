@@ -50,9 +50,9 @@ Since wood is not being considered as a structural material for this bridge, the
 
 Based on these considerations, I decided to move forward with the Warren and Pratt trusses to determine which requires less material while still satisfying the safety and deflection requirements.
 
-## Truss Comparison 
+# Truss Comparison 
 
-### Design Geometry and Assumptions 
+## Design Geometry and Assumptions 
 To fairly compare the Warren and Pratt trusses, I decided to keep the initial dimensions and loading conditions the same for both designs. This would show how the truss configuration itself affects the  performance and amount of material needed.
 
 Both designs would have a span of 12 m, a height of 2.5 m, and six bottom panels, each measuring 2 m in length. These dimensions would be adjusted later to further optimize the weight of the bridge.
@@ -65,66 +65,117 @@ Since the bridge consists of two of the longitudinal trusses, the pedestrian loa
 
 I will use a fairly straightforward way to split the distributed load onto each of the node. All of the middle nodes typically assume the (distributed load x length of the member) while the end nodes have half of that point/equivalent load.
 
-For *Interior Joints* (B, C, D, E, F): P = 1.25kN/m(2m) = 2.5 kN 
-For *End Joints* (A, G): P = 1.25kN/m(1m) = 1.25 kN 
+**For Interior Joints (B, C, D, E, F): P = 1.25kN/m(2m) = 2.5 kN**
+**For End Joints (A, G): P = 1.25kN/m(1m) = 1.25 kN**
 
 ## Support Reactions 
 Because the bottom of both bridges are the same, the support reactions at A and G will also be the same. I will use the Warren bridge to perform the support reaction calculations. 
 *insert image of the FBD* 
 *insert image of support reaction calculations* 
 
-A<sub>y</sub> = G<sub>y</sub> = 7.5kN 
+**A<sub>y</sub> = G<sub>y</sub> = 7.5kN**
 
-A<sub>x</sub> = 0kN 
+**A<sub>x</sub> = 0kN**
 ## Design A: Warren Truss 
 
 ** insert photo of the truss **
 
-Next I calculated the length and angle of each diagonal member: 
+I calculated the length and angle of each diagonal member: 
+
 **L = 2.693m**
 
 **θ = 68.20°**
 
+**Total member length = 54.31m** 
+
 ### Member force analysis 
 Before performing the calculations, I will assume all of the unknown member forces are initially in tension. Since the Warren truss is symmetric, I will only solve half of the truss. 
 
-### Joint A 
-*image*
+*insert image of calculations and table* 
 
-**F<sub>AH</sub> = 6.731 kN (C) = F<sub>GM</sub>** 
-
-**F<sub>AB</sub> = 2.500 kN (T) = F<sub>FG</sub>** 
-
-### Joint H 
-*image*
-
-**F<sub>HB</sub> = 6.731 kN (T) = F<sub>MF</sub>**
-**F<sub>HI</sub> = 5.000 kN (C) = F<sub>LM</sub>**
-
-### Joint B
-*image*
-
-**F<sub>BI</sub> = 4.039 kN (C) = F<sub>FL</sub>**
-**F<sub>BC</sub> = 6.500 kN (T) = F<sub>EF</sub>**
-
-### Joint I
-*image*
-
-**F<sub>IC</sub> = 4.039 kN (T) = F<sub>LE</sub>**
-**F<sub>IJ</sub> = 8.000 kN (C) = F<sub>KL</sub>**
-
-### Joint C
-*image*
-
-**F<sub>CJ</sub> = 1.346 kN (C) = F<sub>EK</sub>**
-**F<sub>CD</sub> = 8.500 kN (T) = F<sub>DE</sub>**
-
-### Joint J
-*image*
-
-**F<sub>JD</sub> = 1.346 kN (T) = F<sub>KD</sub>**
-**F<sub>JK</sub> = 9.000 kN (C)**
-
-### Conclusion 
 The maximum tensile force was found to be 8.5 kN in members CD and DE, while the maximum compressive force was found to be 9.0 kN in member JK.
+
+## Design B: Pratt Truss 
+** insert photo of the truss **
+
+I calculated the length and angle of each diagonal member: 
+
+**L = 3.202m**
+
+**θ = 51.34°**
+
+**Total member length = 51.71m**
+
+### Member force analysis 
+Before performing the calculations, I will assume all of the unknown member forces are initially in tension. Since the Pratt truss is symmetric, I will only solve half of the truss. 
+
+*Insert image of calculations and table* 
+
+The maximum tensile force was found to be 8.0 kN in members CD and DE, while the maximum compressive force was found to be 9.0 kN in member IJ, JK.
+
+## Truss Selection 
+After completing the member force analysis for both trusses, I decided to move forward with the **Pratt truss**. Compared to the Warren truss, the Pratt truss has fewer members, less total member length, and fewer members experiencing compression.
+
+Based on these results, the Pratt truss seems to be a promising design for minimizing material usage. I will continue with material selection, cross-sectional sizing, and more structural analysis with the Pratt truss. 
+
+## Material Selection 
+When selecting a material for the Pratt truss, I initially considered ASTM-A36 structural steel and ASTM-A709 Grade 345 high-strength low-alloy steel.
+
+Even though both materials have the same density and modulus of elasticity, but ASTM-A709 Grade 345 has a higher yield strength. This could allow for smaller cross-sectional areas in members without compromising the required factor of safety.
+
+Since the goal is to minimize the amount of material used while maintaining  safety, I decided to use ASTM-A709 Grade 345 steel. This material is also commly used in bridge construction. 
+
+The following material properties are from the textbook:
+
+Using these values, I will then calculate the maximum allowable normal stress and minimum cross sectional area for each member. 
+
+## Cross Sectional Design 
+The normal stress experienced by each member can be calculated using:
+
+$$
+\sigma = \frac{F}{A}
+$$
+
+The required factor of safety is:
+
+$$
+FS = \frac{\sigma_y}{|\sigma|} \geq 2
+$$
+
+$$
+\sigma_{\text{allow}} = \frac{\sigma_y}{FS}
+$$
+
+$$
+\sigma_{\text{allow}} = \frac{345}{2} = 172.5 MPa
+$$
+
+Rearranging the normal stress equation, we can 
+determine the minimum cross-sectional area 
+required for each member:
+
+$$
+A_{\min} = \frac{|F|}{\sigma_{\text{allow}}}
+$$
+For the cross-sectional geometry, I decided to use solid square cross sections for all members of the Pratt truss.Since the members are assumed to experience only axial tension or compression and buckling is neglected I chose a solid square cross section to simplify the calculations and manufacturing of the members. 
+
+The cross-sectional area can be calculated using:
+
+$$
+A = b^2
+$$
+
+where $b$ is the side length of the square cross section.
+
+After calculating the minimum cross-sectional area required for each member, I noticed that choosing dimensions individually would make members of different sizes directly next to one another (looks odd). I decided to group the members based on their roles. The cross-sectional dimensions for each group were selected based on the member experiencing the greatest magnitude of force within that group.
+
+*insert table* 
+
+Selected dimensions (not final): 
+Group Bottom: 7 x 7 mm 
+Group Top: 8 x 8 mm 
+Group End: 7 x 7 mm 
+Group Diagonal: 6 x 6 mm 
+Group Vertical 4 x 4 mm 
+
 
