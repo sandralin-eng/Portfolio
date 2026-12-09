@@ -59,16 +59,8 @@ Both designs would have a span of 12 m, a height of 2.5 m, and six bottom panels
 
 Each bridge consists of two identical longitudinal trusses separated by a width of 2 m. The pedestrian load is assumed to be evenly distributed between the two trusses, allowing each truss to be analyzed independently. All connections are assumed to be idealized pin joints, so the truss members experience only axial tension or compression. A pin support and a roller support are placed at opposite ends of each truss.
 
-## Member Force Analysis 
-## Design A: Warren Truss 
-
-** insert photo of the truss **
-
-Next I calculated the length and angle of each diagonal member: 
-L = 2.693m 
-θ = 68.20°
-
-### Loading Conditions 
+# Member Force Analysis 
+## Loading Conditions 
 Since the bridge consists of two of the longitudinal trusses, the pedestrian load acting on each of them is P = 15kN. The uniform distrubted load is w = 15kN / 12m = 1.25 kN/m. 
 
 I will use a fairly straightforward way to split the distributed load onto each of the node. All of the middle nodes typically assume the (distributed load x length of the member) while the end nodes have half of that point/equivalent load.
@@ -76,21 +68,63 @@ I will use a fairly straightforward way to split the distributed load onto each 
 For *Interior Joints* (B, C, D, E, F): P = 1.25kN/m(2m) = 2.5 kN 
 For *End Joints* (A, G): P = 1.25kN/m(1m) = 1.25 kN 
 
-### Support Reactions 
+## Support Reactions 
+Because the bottom of both bridges are the same, the support reactions at A and G will also be the same. I will use the Warren bridge to perform the support reaction calculations. 
 *insert image of the FBD* 
 *insert image of support reaction calculations* 
 
 A<sub>y</sub> = G<sub>y</sub> = 7.5kN 
 
 A<sub>x</sub> = 0kN 
+## Design A: Warren Truss 
+
+** insert photo of the truss **
+
+Next I calculated the length and angle of each diagonal member: 
+**L = 2.693m**
+
+**θ = 68.20°**
 
 ### Member force analysis 
 Before performing the calculations, I will assume all of the unknown member forces are initially in tension. Since the Warren truss is symmetric, I will only solve half of the truss. 
 
 ### Joint A 
 *image*
-**F<sub>AH</sub> = 6.731 kN (C)** 
 
-**F<sub>AB</sub> = 2.50 kN (T)** 
+**F<sub>AH</sub> = 6.731 kN (C) = F<sub>GM</sub>** 
+
+**F<sub>AB</sub> = 2.500 kN (T) = F<sub>FG</sub>** 
 
 ### Joint H 
+*image*
+
+**F<sub>HB</sub> = 6.731 kN (T) = F<sub>MF</sub>**
+**F<sub>HI</sub> = 5.000 kN (C) = F<sub>LM</sub>**
+
+### Joint B
+*image*
+
+**F<sub>BI</sub> = 4.039 kN (C) = F<sub>FL</sub>**
+**F<sub>BC</sub> = 6.500 kN (T) = F<sub>EF</sub>**
+
+### Joint I
+*image*
+
+**F<sub>IC</sub> = 4.039 kN (T) = F<sub>LE</sub>**
+**F<sub>IJ</sub> = 8.000 kN (C) = F<sub>KL</sub>**
+
+### Joint C
+*image*
+
+**F<sub>CJ</sub> = 1.346 kN (C) = F<sub>EK</sub>**
+**F<sub>CD</sub> = 8.500 kN (T) = F<sub>DE</sub>**
+
+### Joint J
+*image*
+
+**F<sub>JD</sub> = 1.346 kN (T) = F<sub>KD</sub>**
+**F<sub>JK</sub> = 9.000 kN (C)**
+
+### Conclusion 
+The maximum tensile force was found to be 8.5 kN in members CD and DE, while the maximum compressive force was found to be 9.0 kN in member JK.
+
