@@ -295,5 +295,3 @@ After comparing different truss configurations and testing different cross-secti
 
 The final design uses ASTM-A709 Grade 345 steel and has a total longitudinal truss mass of 29.736 kg, a minimum factor of safety of 2.022, and a maximum vertical deflection of 19.796 mm.
 
-Although the final design satisfies the requirements of this project, there are additional factors that would need to be considered before constructing the bridge, including buckling, connection design, lateral stability, and different loading conditions.
-
